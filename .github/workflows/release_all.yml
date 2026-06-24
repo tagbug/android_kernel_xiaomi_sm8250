@@ -86,7 +86,7 @@ jobs:
             
             - **构建日期 / Build Date:** ${{ steps.vars.outputs.BUILD_DATE }}
             - **提交哈希 / Commit SHA:** `${{ steps.vars.outputs.SHA_SHORT }}`
-            - **功能详情 / Features Detail:** [README.md](https://github.com/AstideLabs/android_kernel_xiaomi_sm8250/blob/android16-aptusitu-new/README.md)
+            - **功能详情 / Features Detail:** [README.md](https://github.com/AstideLabs/android_kernel_xiaomi_sm8250/blob/android16-utisutpa-new/README.md)
             - **包含设备 / Devices:** `psyche, thyme, umi, munch, lmi, cmi, cas, apollo, alioth, elish, enuma, dagu, pipa`
             
             ### 更新内容 / What's Changed
